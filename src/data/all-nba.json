@@ -1,0 +1,1052 @@
+{
+  "rows": [
+    {
+      "owner": "Ajay",
+      "name": "Stephen Curry",
+      "id": "201939",
+      "team": "GSW",
+      "pick": 1,
+      "history": [
+        3,
+        2,
+        null
+      ],
+      "injury": null,
+      "appearances": 12,
+      "qualifying": 11,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Gandhari",
+      "name": "Tyrese Maxey",
+      "id": "1630178",
+      "team": "PHI",
+      "pick": 2,
+      "probs": [
+        0.2305228792272018,
+        0.5389542415455965,
+        0.20573358446140158
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.005738373085857579,
+      "history": [
+        null,
+        null,
+        3
+      ],
+      "injury": null,
+      "appearances": 24,
+      "qualifying": 24,
+      "games": 25,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Keshav",
+      "name": "Scottie Barnes",
+      "id": "1630567",
+      "team": "TOR",
+      "pick": 3,
+      "probs": [
+        0.03732688734412946,
+        0.28349441348047755,
+        0.5311315011437036
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.00216083375552243,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 17,
+      "qualifying": 17,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Sam",
+      "name": "Nikola Jokic",
+      "id": "203999",
+      "team": "DEN",
+      "pick": 4,
+      "probs": [
+        0.5,
+        0.4222819424634415,
+        0.07081925198292338
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.016990085018911655,
+      "history": [
+        1,
+        1,
+        1
+      ],
+      "injury": null,
+      "appearances": 22,
+      "qualifying": 22,
+      "games": 22,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Noah",
+      "name": "Cade Cunningham",
+      "id": "1630595",
+      "team": "DET",
+      "pick": 5,
+      "probs": [
+        0.2305228792272018,
+        0.5389542415455965,
+        0.20573358446140158
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.005738373085857579,
+      "history": [
+        null,
+        3,
+        1
+      ],
+      "injury": null,
+      "appearances": 15,
+      "qualifying": 15,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Noah",
+      "name": "Jalen Brunson",
+      "id": "1628973",
+      "team": "NYK",
+      "pick": 6,
+      "probs": [
+        0.09534946489910949,
+        0.46682703598668857,
+        0.3777368489401943
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0034521686691812523,
+      "history": [
+        2,
+        2,
+        2
+      ],
+      "injury": null,
+      "appearances": 24,
+      "qualifying": 24,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Sam",
+      "name": "Victor Wembanyama",
+      "id": "1641705",
+      "team": "SAS",
+      "pick": 7,
+      "probs": [
+        0.9046505351008906,
+        0.0867719794853975,
+        0.007867815014611423
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.5677031856319101,
+      "history": [
+        null,
+        null,
+        1
+      ],
+      "injury": null,
+      "appearances": 23,
+      "qualifying": 24,
+      "games": 25,
+      "cup": true,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Keshav",
+      "name": "Donovan Mitchell",
+      "id": "1628378",
+      "team": "CLE",
+      "pick": 8,
+      "probs": [
+        0.015206160788994358,
+        0.1401594397963749,
+        0.5175194198265914
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0017295296127035815,
+      "history": [
+        null,
+        1,
+        2
+      ],
+      "injury": null,
+      "appearances": 23,
+      "qualifying": 23,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Gandhari",
+      "name": "Anthony Edwards",
+      "id": "1630162",
+      "team": "MIN",
+      "pick": 9,
+      "history": [
+        2,
+        2,
+        null
+      ],
+      "injury": null,
+      "appearances": 4,
+      "qualifying": 4,
+      "games": 25,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Ajay",
+      "name": "Jayson Tatum",
+      "id": "1628369",
+      "team": "BOS",
+      "pick": 10,
+      "probs": [
+        0.679178699175393,
+        0.28349441348047766,
+        0.03415420450164419
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.02406928711012484,
+      "history": [
+        1,
+        1,
+        null
+      ],
+      "injury": null,
+      "appearances": 22,
+      "qualifying": 23,
+      "games": 24,
+      "cup": true,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Ajay",
+      "name": "Giannis Antetokounmpo",
+      "id": "203507",
+      "team": "MIA",
+      "pick": 11,
+      "probs": [
+        0.7772998611746911,
+        0.1997227689152833,
+        0.021050635246698146
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.027951430192403044,
+      "history": [
+        1,
+        1,
+        null
+      ],
+      "injury": null,
+      "appearances": 21,
+      "qualifying": 21,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Gandhari",
+      "name": "Tyrese Haliburton",
+      "id": "1630169",
+      "team": "IND",
+      "pick": 12,
+      "history": [
+        3,
+        3,
+        null
+      ],
+      "injury": null,
+      "appearances": 7,
+      "qualifying": 7,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Keshav",
+      "name": "Luka Doncic",
+      "id": "1629029",
+      "team": "LAL",
+      "pick": 13,
+      "probs": [
+        0.8519528019683106,
+        0.13398357098844382,
+        0.012894116778190079
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.2987911503325843,
+      "history": [
+        1,
+        null,
+        1
+      ],
+      "injury": null,
+      "appearances": 21,
+      "qualifying": 21,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Sam",
+      "name": "Shai Gilgeous-Alexander",
+      "id": "1628983",
+      "team": "OKC",
+      "pick": 14,
+      "probs": [
+        0.5,
+        0.4222819424634415,
+        0.07081925198292338
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.016990085018911655,
+      "history": [
+        1,
+        1,
+        1
+      ],
+      "injury": null,
+      "appearances": 23,
+      "qualifying": 23,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Noah",
+      "name": "Cooper Flagg",
+      "id": "1642843",
+      "team": "DAL",
+      "pick": 15,
+      "probs": [
+        0.2305228792272018,
+        0.5389542415455965,
+        0.20573358446140158
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.005738373085857579,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 22,
+      "qualifying": 22,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Noah",
+      "name": "Stephon Castle",
+      "id": "1642264",
+      "team": "SAS",
+      "pick": 16,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 24,
+      "qualifying": 25,
+      "games": 25,
+      "cup": true,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Sam",
+      "name": "Kevin Durant",
+      "id": "201142",
+      "team": "HOU",
+      "pick": 17,
+      "probs": [
+        0.015206160788994358,
+        0.1401594397963749,
+        0.5175194198265914
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0017295296127035815,
+      "history": [
+        2,
+        null,
+        2
+      ],
+      "injury": null,
+      "appearances": 24,
+      "qualifying": 24,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Keshav",
+      "name": "Bam Adebayo",
+      "id": "1628389",
+      "team": "MIA",
+      "pick": 18,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 23,
+      "qualifying": 23,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Gandhari",
+      "name": "Kawhi Leonard",
+      "id": "202695",
+      "team": "TOR",
+      "pick": 19,
+      "history": [
+        2,
+        null,
+        2
+      ],
+      "injury": null,
+      "appearances": 2,
+      "qualifying": 2,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Ajay",
+      "name": "Jalen Williams",
+      "id": "1631114",
+      "team": "OKC",
+      "pick": 20,
+      "history": [
+        null,
+        3,
+        null
+      ],
+      "injury": null,
+      "appearances": 3,
+      "qualifying": 3,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Ajay",
+      "name": "Paolo Banchero",
+      "id": "1631094",
+      "team": "ORL",
+      "pick": 21,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 2,
+      "qualifying": 2,
+      "games": 22,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Gandhari",
+      "name": "Jaylen Brown",
+      "id": "1627759",
+      "team": "PHI",
+      "pick": 22,
+      "probs": [
+        0.0006788859089294161,
+        0.007479333495557677,
+        0.07763482862801518
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0011537873980885412,
+      "history": [
+        null,
+        null,
+        2
+      ],
+      "injury": null,
+      "appearances": 16,
+      "qualifying": 16,
+      "games": 25,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Keshav",
+      "name": "Deni Avdija",
+      "id": "1630166",
+      "team": "POR",
+      "pick": 23,
+      "probs": [
+        0.015206160788994358,
+        0.1401594397963749,
+        0.5175194198265914
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0017295296127035815,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 22,
+      "qualifying": 22,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Sam",
+      "name": "Devin Booker",
+      "id": "1626164",
+      "team": "PHX",
+      "pick": 24,
+      "probs": [
+        0.0006788859089294161,
+        0.007479333495557677,
+        0.07763482862801518
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0011537873980885412,
+      "history": [
+        3,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 23,
+      "qualifying": 23,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Noah",
+      "name": "Karl-Anthony Towns",
+      "id": "1626157",
+      "team": "NYK",
+      "pick": 25,
+      "probs": [
+        0.004196404268021793,
+        0.04451036449104675,
+        0.33061563121033594
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0014417543027695414,
+      "history": [
+        null,
+        3,
+        null
+      ],
+      "injury": null,
+      "appearances": 22,
+      "qualifying": 22,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Noah",
+      "name": "Jalen Johnson",
+      "id": "1630552",
+      "team": "ATL",
+      "pick": 26,
+      "probs": [
+        0.0006788859089294161,
+        0.007479333495557677,
+        0.07763482862801518
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0011537873980885412,
+      "history": [
+        null,
+        null,
+        3
+      ],
+      "injury": null,
+      "appearances": 20,
+      "qualifying": 20,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Sam",
+      "name": "Joel Embiid",
+      "id": "203954",
+      "team": "PHI",
+      "pick": 27,
+      "probs": [
+        2.0525180336659886e-05,
+        0.0002294182411670266,
+        0.002779594629719708
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0008656287072572372,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 18,
+      "qualifying": 18,
+      "games": 25,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Keshav",
+      "name": "Jamal Murray",
+      "id": "1627750",
+      "team": "DEN",
+      "pick": 28,
+      "probs": [
+        0.0006788859089294161,
+        0.007479333495557677,
+        0.07763482862801518
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0011537873980885412,
+      "history": [
+        null,
+        null,
+        3
+      ],
+      "injury": null,
+      "appearances": 21,
+      "qualifying": 21,
+      "games": 22,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Gandhari",
+      "name": "Chet Holmgren",
+      "id": "1631096",
+      "team": "OKC",
+      "pick": 29,
+      "history": [
+        null,
+        null,
+        3
+      ],
+      "injury": null,
+      "appearances": 3,
+      "qualifying": 3,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Ajay",
+      "name": "Evan Mobley",
+      "id": "1630596",
+      "team": "CLE",
+      "pick": 30,
+      "history": [
+        null,
+        2,
+        null
+      ],
+      "injury": null,
+      "appearances": 13,
+      "qualifying": 13,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Ajay",
+      "name": "Trae Young",
+      "id": "1629027",
+      "team": "WAS",
+      "pick": 31,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 24,
+      "qualifying": 24,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Gandhari",
+      "name": "Damian Lillard",
+      "id": "203081",
+      "team": "POR",
+      "pick": 32,
+      "probs": [
+        2.0525180336659886e-05,
+        0.0002294182411670266,
+        0.002779594629719708
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0008656287072572372,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 18,
+      "qualifying": 18,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Keshav",
+      "name": "Pascal Siakam",
+      "id": "1627783",
+      "team": "IND",
+      "pick": 33,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 23,
+      "qualifying": 23,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Sam",
+      "name": "Brandon Miller",
+      "id": "1641706",
+      "team": "CHA",
+      "pick": 34,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 20,
+      "qualifying": 19,
+      "games": 22,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Noah",
+      "name": "Jalen Duren",
+      "id": "1631105",
+      "team": "DET",
+      "pick": 35,
+      "history": [
+        null,
+        null,
+        3
+      ],
+      "injury": null,
+      "appearances": 2,
+      "qualifying": 1,
+      "games": 23,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Noah",
+      "name": "Amen Thompson",
+      "id": "1641708",
+      "team": "HOU",
+      "pick": 36,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 23,
+      "qualifying": 23,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Sam",
+      "name": "AJ Dybantsa",
+      "id": "1643407",
+      "team": "WAS",
+      "pick": 37,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 20,
+      "qualifying": 20,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Keshav",
+      "name": "Valdez Edgecombe Jr.",
+      "id": "1642845",
+      "team": "PHI",
+      "pick": 38,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 24,
+      "qualifying": 24,
+      "games": 25,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Gandhari",
+      "name": "Keyonte George",
+      "id": "1641718",
+      "team": "UTA",
+      "pick": 39,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 24,
+      "qualifying": 24,
+      "games": 25,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "owner": "Ajay",
+      "name": "Payton Pritchard",
+      "id": "1630202",
+      "team": "BOS",
+      "pick": 40,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 24,
+      "qualifying": 25,
+      "games": 24,
+      "cup": true,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "name": "Alperen Sengun",
+      "team": "HOU",
+      "id": "1630578",
+      "probs": [
+        0.060086650174007626,
+        0.3777368489401943,
+        0.4668270359866886
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0024686448318076764,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 22,
+      "qualifying": 21,
+      "games": 24,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "name": "Franz Wagner",
+      "team": "ORL",
+      "id": "1630532",
+      "probs": [
+        0.004196404268021793,
+        0.04451036449104675,
+        0.33061563121033594
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0014417543027695414,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "games": 22,
+      "appearances": 22,
+      "qualifying": 22,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "name": "LaMelo Ball",
+      "team": "MIN",
+      "id": "1630163",
+      "probs": [
+        0.0006788859089294161,
+        0.007479333495557677,
+        0.07763482862801518
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0011537873980885412,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 19,
+      "qualifying": 19,
+      "games": 25,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "name": "LeBron James",
+      "team": "PHI",
+      "id": "2544",
+      "probs": [
+        0.0006788859089294161,
+        0.007479333495557677,
+        0.07763482862801518
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0011537873980885412,
+      "history": [
+        3,
+        2,
+        null
+      ],
+      "injury": null,
+      "appearances": 19,
+      "qualifying": 19,
+      "games": 25,
+      "gamesAsOf": "2026-12-11"
+    },
+    {
+      "name": "Ty Jerome",
+      "team": "MEM",
+      "id": "1629660",
+      "probs": [
+        0.0006788859089294161,
+        0.007479333495557677,
+        0.07763482862801518
+      ],
+      "direct": [
+        false,
+        false,
+        false
+      ],
+      "mvp": 0.0011537873980885412,
+      "history": [
+        null,
+        null,
+        null
+      ],
+      "injury": null,
+      "appearances": 19,
+      "qualifying": 19,
+      "games": 25,
+      "gamesAsOf": "2026-12-11"
+    }
+  ],
+  "final": false,
+  "source": "TheSpread",
+  "updated": "2026-12-12"
+}

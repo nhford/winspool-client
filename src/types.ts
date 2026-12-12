@@ -43,7 +43,35 @@ export type UpdateTimeRow = {
   update_time: string;
 };
 
+export type AllNBAPlayer = {
+  name: string;
+  id?: string;
+  team?: string;
+  owner?: string;
+  pick?: number;
+  mvp?: number | null;
+  probs?: number[];
+  direct?: boolean[];
+  history: (number | null)[];
+  games?: number;
+  qualifying?: number;
+  appearances?: number;
+  cup?: boolean;
+  gamesAsOf?: string;
+  injury?: string | null;
+  points?: number;
+};
+
+export type AllNBASnapshot = {
+  rows: AllNBAPlayer[];
+  source: string;
+  updated: string;
+  final: boolean;
+  injuriesAvailable?: boolean;
+};
+
 export type PoolDataPayload = {
+  allNBA?: AllNBASnapshot;
   nfl_standings: StandingRow[];
   nfl_h2h: H2HRow[];
   nba_standings: StandingRow[];

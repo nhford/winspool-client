@@ -9,8 +9,11 @@ import CurrentStandings from "./content/CurrentStandings";
 import HeadToHead from "./content/HeadToHead";
 import FullDraft from "./content/FullDraft";
 import HowTo from "./content/HowTo";
+import AllNBA from "./content/AllNBA";
 
-const YEAR_OPTIONS: Record<Sport, string[]> = {
+type Tab = Sport | "all-nba";
+const YEAR_OPTIONS: Record<Tab, string[]> = {
+  "all-nba": ["2026"],
   mlb: ["2026", "2025"],
   nba: ["2026", "2025", "2024"],
   nfl: ["2026", "2025", "2024"],
@@ -19,9 +22,10 @@ const YEAR_OPTIONS: Record<Sport, string[]> = {
   traitors: ["2026"],
 };
 
-const SPORT_OPTIONS: Sport[] = ["mlb", "nba", "nfl", "wnba", "fantasy"];
+const SPORT_OPTIONS: Tab[] = ["mlb", "nba", "all-nba", "nfl", "wnba", "fantasy"];
 
-const PATH_SPORTS: Sport[] = [
+const PATH_SPORTS: Tab[] = [
+  "all-nba",
   "mlb",
   "nba",
   "nfl",
@@ -30,11 +34,11 @@ const PATH_SPORTS: Sport[] = [
   "traitors",
 ];
 
-function isPathSport(value: string): value is Sport {
-  return PATH_SPORTS.includes(value as Sport);
+function isPathSport(value: string): value is Tab {
+  return PATH_SPORTS.includes(value as Tab);
 }
 
-function sportFromPath(): Sport | null {
+function sportFromPath(): Tab | null {
   const segment = window.location.pathname
     .replace(/\/$/, "")
     .split("/")
@@ -45,7 +49,7 @@ function sportFromPath(): Sport | null {
 
 export default function SiteLayout() {
   const initialSport = sportFromPath() ?? defaultSport();
-  const [sport, setSport] = useState<Sport>(initialSport);
+  const [sport, setSport] = useState<Tab>(initialSport);
   const [year, setYear] = useState(YEAR_OPTIONS[initialSport][0]);
   const isFantasy = sport === "fantasy";
   const isTraitors = sport === "traitors";
@@ -62,7 +66,7 @@ export default function SiteLayout() {
     return () => window.removeEventListener("popstate", onPopState);
   }, []);
 
-  const selectSport = (next: Sport) => {
+  const selectSport = (next: Tab) => {
     setSport(next);
     const nextPath = `/${next}`;
     if (window.location.pathname.replace(/\/$/, "") !== nextPath) {
@@ -77,30 +81,36 @@ export default function SiteLayout() {
           item={sport}
           options={SPORT_OPTIONS}
           setItem={selectSport}
-          labels={{ fantasy: "Fantasy" }}
+          labels={{ fantasy: "Fantasy", "all-nba": "All-NBA" }}
         />
       )}
-      <LastUpdated sport={sport} />
-      {!isTraitors && (
-        <Toggle
-          item={year}
-          options={YEAR_OPTIONS[sport]}
-          setItem={setYear}
-        />
-      )}
-      <h2 className="my-3 text-xl font-semibold sm:text-2xl">
-        Current Standings
-      </h2>
-      <CurrentStandings sport={sport} year={parseInt(year, 10)} />
-      {!isTraitors && (
+      {sport === "all-nba" ? (
+        <AllNBA />
+      ) : (
         <>
-          <h2 className="my-3 text-xl font-semibold sm:text-2xl">Head to Head</h2>
-          <HeadToHead sport={sport} year={parseInt(year, 10)} />
+          <LastUpdated sport={sport} />
+          {!isTraitors && (
+            <Toggle
+              item={year}
+              options={YEAR_OPTIONS[sport]}
+              setItem={setYear}
+            />
+          )}
+          <h2 className="my-3 text-xl font-semibold sm:text-2xl">
+            Current Standings
+          </h2>
+          <CurrentStandings sport={sport} year={parseInt(year, 10)} />
+          {!isTraitors && (
+            <>
+              <h2 className="my-3 text-xl font-semibold sm:text-2xl">Head to Head</h2>
+              <HeadToHead sport={sport} year={parseInt(year, 10)} />
+            </>
+          )}
+          <h2 className="my-3 text-xl font-semibold sm:text-2xl">Full Draft</h2>
+          <FullDraft sport={sport} year={parseInt(year, 10)} />
+          {!isFantasy && !isTraitors && <HowTo />}
         </>
       )}
-      <h2 className="my-3 text-xl font-semibold sm:text-2xl">Full Draft</h2>
-      <FullDraft sport={sport} year={parseInt(year, 10)} />
-      {!isFantasy && !isTraitors && <HowTo />}
     </div>
   );
 }

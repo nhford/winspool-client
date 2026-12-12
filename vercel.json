@@ -1,7 +1,7 @@
 {
     "rewrites": [
       {
-        "source": "/:sport(mlb|nba|nfl|wnba|fantasy|traitors)",
+        "source": "/:sport(mlb|nba|all-nba|nfl|wnba|fantasy|traitors)",
         "destination": "/index.html"
       }
     ],
