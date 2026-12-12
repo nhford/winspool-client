@@ -57,6 +57,7 @@ export default async function handler(_, res) {
       { data: fantasy_standings_result, error: fantasy_standings_error },
       { data: fantasy_h2h_result, error: fantasy_h2h_error },
       { data: traitors_standings_result, error: traitors_standings_error },
+      { data: allNBA },
       { data: updated_result, error: updated_error },
     ] = await Promise.all([
       client.from(nfl_standings).select("*"),
@@ -70,6 +71,7 @@ export default async function handler(_, res) {
       client.from(fantasy_standings).select("*"),
       client.from(fantasy_h2h).select("*"),
       client.from(traitors_standings).select("*"),
+      client.from("all_nba").select("snapshot").eq("year", 2026).maybeSingle(),
       client.from(update_time).select("*"),
     ]);
 
@@ -121,6 +123,7 @@ export default async function handler(_, res) {
         ? []
         : withPickInt(traitors_standings_result),
       traitors_h2h: [],
+      allNBA: allNBA?.snapshot,
       updated: updated_result,
     });
   } catch (error) {

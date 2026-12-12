@@ -23,6 +23,8 @@ export default function Toggle<T extends string>({
   return (
     <div className="my-2">
       <ToggleButtonGroup
+        sx={{ maxWidth: "100%", "& button": { minWidth: 0, whiteSpace: "nowrap",
+          px: { xs: 0.6, sm: 1.5 }, fontSize: { xs: "0.68rem", sm: "0.875rem" } } }}
         value={item || null}
         exclusive
         onChange={handleChange}

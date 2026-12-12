@@ -14,6 +14,7 @@ function withFantasy(payload: Partial<PoolDataPayload> = {}): PoolDataPayload {
     mlb_h2h: payload.mlb_h2h ?? [],
     wnba_standings: payload.wnba_standings ?? [],
     wnba_h2h: payload.wnba_h2h ?? [],
+    allNBA: payload.allNBA,
     updated: payload.updated ?? [],
     fantasy_standings: payload.fantasy_standings?.length
       ? payload.fantasy_standings
